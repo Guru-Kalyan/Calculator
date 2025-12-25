@@ -16,3 +16,6 @@ print(add_result = add(10, 5))
 print(subtract_result = subtract(10, 5)       )
 print(multiply_result = multiply(10, 5))
 print(divide_result = divide(10, 5))
+
+def power(a, b):
+    return a ** b   
